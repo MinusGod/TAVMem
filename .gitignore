@@ -1,0 +1,38 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Benchmark datasets (download from official releases; see data/README.md)
+data/*.json
+data/*.jsonl
+
+# Runtime caches, logs, and raw intermediate checkpoints
+results/
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.bak
+
+# OS / editor artifacts
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/

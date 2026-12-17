@@ -1,0 +1,62 @@
+{
+  "locomo": {
+    "n_sampled": 200,
+    "valid": 193,
+    "agree": 183,
+    "agreement": 0.9482,
+    "cohens_kappa": 0.8743,
+    "qwen_pos_ds_neg": 7,
+    "ds_pos_qwen_neg": 3,
+    "by_method": {
+      "fullctx": {
+        "n": 27,
+        "agree": 26,
+        "agreement": 0.963
+      },
+      "rag": {
+        "n": 27,
+        "agree": 25,
+        "agreement": 0.9259
+      },
+      "rag_k45": {
+        "n": 24,
+        "agree": 22,
+        "agreement": 0.9167
+      },
+      "mem0": {
+        "n": 22,
+        "agree": 22,
+        "agreement": 1.0
+      },
+      "amem": {
+        "n": 25,
+        "agree": 24,
+        "agreement": 0.96
+      },
+      "hipporag_prov": {
+        "n": 26,
+        "agree": 25,
+        "agreement": 0.9615
+      },
+      "tav4_s": {
+        "n": 23,
+        "agree": 22,
+        "agreement": 0.9565
+      },
+      "tav3_l_notemp": {
+        "n": 19,
+        "agree": 17,
+        "agreement": 0.8947
+      }
+    }
+  },
+  "lme": {
+    "n_sampled": 100,
+    "valid": 100,
+    "agree": 97,
+    "agreement": 0.97,
+    "cohens_kappa": 0.9141,
+    "qwen_pos_ds_neg": 3,
+    "ds_pos_qwen_neg": 0
+  }
+}
